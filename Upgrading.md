@@ -1,4 +1,3 @@
-# Upgrading
 Before you start, make sure the slaves are turned off.
 
 nafsdm versions 1.2 and onwards have automatic upgrading. For 1.1-stable and 1.0.1-stable, you can follow this guide to manually upgrade your system.
