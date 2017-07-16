@@ -15,7 +15,7 @@ Start the script.
 
 `bash upgradeMaster.sh`
 
-The upgrader will give you info on what to do after the upgrade is completed. This script can now be deleted.
+The upgrader will give you info on what to do after the upgrade is completed. This script can now be deleted. Currently, this means that you will have to add the "dnssec.yes" or "dnssec.no" flag on all domains in your data file.
 
 `rm -rf upgradeMaster.sh`
 
