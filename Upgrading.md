@@ -1,44 +1,66 @@
-**This guide currently does not work. Update scripts will be released with version 1.2.**
+# Upgrading
+Before you start, make sure the slaves are turned off.
 
-From version 1.2 and after, semi-automatic upgrading is in place. With version 1.2, we also released upgrade scripts for 1.0.1-stable and 1.1-stable.
+nafsdm versions 1.2 and onwards have automatic upgrading. For 1.1-stable and 1.0.1-stable, you can follow this guide to manually upgrade your system.
 
-This guide will show you how to initiate the upgrade for 1.0.1-stable and 1.1-stable.
+## Upgrading nafsdm 1.0.1-stable to latest version
+1.0.1-stable does have config changes, but the script automatically fixes them (currently, but might not in the future).
 
-First off, shut down all slaves. Then you can continue with upgrading the master.
+#### Master upgrade guide
 
-# Master
+To get started, download the upgrade script.
 
-Navigate to the home directory of the master.
+`wget https://raw.githubusercontent.com/MrKaKisen/nafsdm/master/scripts/upgradeMaster.sh`
 
-`cd /home/master-nafsdm`
+Start the script.
 
-Download the upgrade script.
+`bash upgradeMaster.sh`
 
-`wget https://raw.githubusercontent.com/MrKaKisen/nafsdm/master/scripts/upgradeMaster.sh -O temp_upgrade.sh`
+The upgrader will give you info on what to do after the upgrade is completed. This script can now be deleted.
 
-Make the script executable.
+`rm -rf upgradeMaster.sh`
 
-`chmod +x temp_upgrade.sh`
+#### Slave upgrade guide
 
-Run the script.
+To get started, download the upgrade script.
 
-`./temp_upgrade.sh`
+`wget https://raw.githubusercontent.com/MrKaKisen/nafsdm/master/scripts/upgradeSlave.sh`
 
-The upgrader will guide you through. Do as it says.
+Start the script with the operating system you are using as an agrument (like the example below).
 
-Once it's finished, delete the upgrade script.
+`bash upgradeSlave.sh debian`  (debian can be replaced by "ubuntu" or "centos")
 
-`rm -rf temp_upgrade.sh`
+The upgrader will give you info on what to do after the upgrade is completed. This script can now be deleted.
 
-Update your data file with the DNSSEC option (example below shows with nano).
+`rm -rf upgradeSlave.sh`
 
-`nano /home/master-nafsdm/data/domains.txt`
+## Upgrading nafsdm 1.1-stable to latest version
+1.1 currently has no big differences, so script will do everything for ya. :).
 
-Once you're done, verify that the installation is working by running the master once.
+#### Master upgrade guide
 
-`nafsdm-master`
+To get started, download the upgrade script.
 
-# Slave
-Coming soon.
+`wget https://raw.githubusercontent.com/MrKaKisen/nafsdm/master/scripts/upgradeMaster.sh`
 
+Start the script.
 
+`bash upgradeMaster.sh`
+
+The upgrader will give you info on what to do after the upgrade is completed. This script can now be deleted.
+
+`rm -rf upgradeMaster.sh`
+
+#### Slave upgrade guide
+
+To get started, download the upgrade script.
+
+`wget https://raw.githubusercontent.com/MrKaKisen/nafsdm/master/scripts/upgradeSlave.sh`
+
+Start the script with the operating system you are using as an agrument (like the example below).
+
+`bash upgradeSlave.sh debian`  (debian can be replaced by "ubuntu" or "centos")
+
+The upgrader will give you info on what to do after the upgrade is completed. This script can now be deleted.
+
+`rm -rf upgradeSlave.sh`
