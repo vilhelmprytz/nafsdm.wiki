@@ -5,7 +5,7 @@ nafsdm versions 1.2 and onwards have automatic upgrading. For 1.1-stable and 1.0
 ## Upgrading nafsdm 1.0.1-stable to latest version
 1.0.1-stable does have config changes, but the script automatically fixes them (currently, but might not in the future).
 
-#### Master upgrade guide
+#### Master upgrade
 
 To get started, download the upgrade script.
 
@@ -19,7 +19,7 @@ The upgrader will give you info on what to do after the upgrade is completed. Th
 
 `rm -rf upgradeMaster.sh`
 
-#### Slave upgrade guide
+#### Slave upgrade
 
 To get started, download the upgrade script.
 
@@ -36,7 +36,7 @@ The upgrader will give you info on what to do after the upgrade is completed. Th
 ## Upgrading nafsdm 1.1-stable to latest version
 1.1 currently has no big differences, so script will do everything for ya. :).
 
-#### Master upgrade guide
+#### Master upgrade
 
 To get started, download the upgrade script.
 
@@ -50,7 +50,7 @@ The upgrader will give you info on what to do after the upgrade is completed. Th
 
 `rm -rf upgradeMaster.sh`
 
-#### Slave upgrade guide
+#### Slave upgrade
 
 To get started, download the upgrade script.
 
