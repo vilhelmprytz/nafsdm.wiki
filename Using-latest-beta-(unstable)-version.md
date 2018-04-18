@@ -26,4 +26,4 @@ Type in `development` and save the file by hitting `CTRL + X` and then `Y`.
 
 Restart the daemon to make it initiate the update.
 
-`service nafsdm-slave restart`
+`nafscli restart` (nafscli works on versions after 1.2.5-stable)
