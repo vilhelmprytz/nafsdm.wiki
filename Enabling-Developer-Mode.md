@@ -1,7 +1,7 @@
 # Enabling Developer Mode
 Developer mode disables version checking.
 
-Works on versions after 1.2.4-stable (not on 1.2.4-stable).
+Works on versions after 1.2.5-stable.
 
 ### Master
 Open up the file /home/master-nafsdm/pythondaemon/dev_devmode.txt.
