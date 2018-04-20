@@ -1,6 +1,11 @@
 Before you start, make sure the slaves are turned off.
 
-nafsdm versions 1.2 and onwards have automatic upgrading. For 1.1-stable and 1.0.1-stable, you can follow this guide to manually upgrade your system.
+nafsdm versions 1.2 and onwards have automatic upgrading.
+
+In versions after 1.2.5, you can upgrade nafsdm-slave using nafscli. Run the upgrade command.
+`nafscli upgrade`
+
+For 1.1-stable and 1.0.1-stable, you can follow this guide to manually upgrade your system.
 
 ## Upgrading nafsdm 1.0.1-stable to latest version
 1.0.1-stable does have config changes, but the script automatically fixes them (currently, but might not in the future).
