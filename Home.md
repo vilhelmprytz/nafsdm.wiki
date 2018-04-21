@@ -1,4 +1,4 @@
-Welcome to the nafsdm wiki!
+# nafsdm wiki
 
 * [Installation](https://github.com/MrKaKisen/nafsdm/wiki/Installation)
 * [Upgrading](https://github.com/MrKaKisen/nafsdm/wiki/Upgrading) 
