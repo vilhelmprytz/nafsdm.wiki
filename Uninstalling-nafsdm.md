@@ -6,15 +6,7 @@ Uninstalling nafsdm can be done using our uninstallation scripts. Please note th
 
 Download the uninstallation script.
 
-`wget https://raw.githubusercontent.com/MrKaKisen/nafsdm/master/scripts/uninstallMaster.sh`
-
-Make the script executable.
-
-`chmod +x uninstallMaster.sh`
-
-Run the script.
-
-`./uninstallMaster.sh`
+`bash <(curl -s https://raw.githubusercontent.com/MrKaKisen/nafsdm/master/scripts/uninstallMaster.sh)`
 
 The uninstaller will ask you to confirm the operation. If no errors showed up during uninstallation, you've successfully uninstalled nafsdm.
 
@@ -22,14 +14,6 @@ The uninstaller will ask you to confirm the operation. If no errors showed up du
 
 Download the uninstallation script.
 
-`wget https://raw.githubusercontent.com/MrKaKisen/nafsdm/master/scripts/uninstallSlave.sh`
-
-Make the script executable.
-
-`chmod +x uninstallSlave.sh`
-
-Run the script.
-
-`./uninstallSlave.sh`
+`bash <(curl -s https://raw.githubusercontent.com/MrKaKisen/nafsdm/master/scripts/uninstallSlave.sh)`
 
 The uninstaller will ask you to confirm the operation. If no errors showed up during uninstallation, you've successfully uninstalled nafsdm.
